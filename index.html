@@ -23,7 +23,10 @@
   section { padding: 44px 0; border-top: 1px solid #11302e; }
   h2 { color: var(--teal); font-size: 1.5rem; margin-bottom: 18px; }
   .shots { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
-  .shot { width: 220px; height: 460px; border: 1.5px dashed #1d4a47; border-radius: 24px; display: flex; align-items: center; justify-content: center; color: #4a6f6c; font-size: 0.85rem; text-align: center; padding: 12px; }
+  .shot { width: 220px; display: flex; flex-direction: column; align-items: center; gap: 10px; color: #4a6f6c; font-size: 0.85rem; text-align: center; }
+  .shot img { width: 100%; border-radius: 24px; border: 1px solid #1d4a47; display: block; }
+  .shot.watch img { border-radius: 20%; }
+  .shot figcaption { color: var(--muted); font-size: 0.85rem; }
   ul.features { list-style: none; }
   ul.features li { padding: 10px 0 10px 30px; position: relative; }
   ul.features li::before { content: "✓"; color: var(--teal); position: absolute; left: 0; font-weight: 700; }
@@ -60,9 +63,10 @@
   <section>
     <h2>Screenshots</h2>
     <div class="shots">
-      <div class="shot">Screenshot placeholder — session running</div>
-      <div class="shot">Screenshot placeholder — summary screen</div>
-      <div class="shot">Screenshot placeholder — Apple Watch / Wear OS</div>
+      <figure class="shot"><img src="shots/phone-running.png" alt="Tocos session running: countdown with three contractions recorded" loading="lazy"><figcaption>One 10-minute check</figcaption></figure>
+      <figure class="shot"><img src="shots/phone-summary.png" alt="Tocos session summary: contractions, average duration, strength and frequency" loading="lazy"><figcaption>The numbers your midwife asks for</figcaption></figure>
+      <figure class="shot"><img src="shots/phone-history.png" alt="Tocos history: three past sessions with their summaries" loading="lazy"><figcaption>See the pattern build</figcaption></figure>
+      <figure class="shot watch"><img src="shots/watch-running.png" alt="Tocos running on Apple Watch" loading="lazy"><figcaption>Runs on your wrist too</figcaption></figure>
     </div>
   </section>
 
