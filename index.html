@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tocos — Contraction Timer | The 10-minute labour check</title>
-<meta name="description" content="Tocos is the contraction timer that works like a midwife thinks: one 10-minute check that tells you how often, how long, and how strong. iPhone, Apple Watch, Android and Wear OS. No subscription, no ads, no data collection.">
+<meta name="description" content="Tocos is the contraction timer that works like a midwife thinks: one 10-minute check that tells you how often, how long, and how strong. iPhone and Apple Watch; Android and Wear OS coming soon. No subscription, no ads, no data collection.">
 <style>
   :root { --teal: #00D9D9; --bg: #040d0d; --panel: #0a1a19; --text: #e8f4f3; --muted: #9db8b6; }
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -20,6 +20,7 @@
   .badge { display: inline-block; border: 1.5px solid var(--teal); color: var(--teal); border-radius: 10px; padding: 12px 26px; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
   .badge small { display: block; font-weight: 400; font-size: 0.72rem; color: var(--muted); }
   .badge:hover { background: rgba(0,217,217,0.08); }
+  .badge-soon, .badge-soon:hover { opacity: 0.5; cursor: default; background: none; }
   section { padding: 44px 0; border-top: 1px solid #11302e; }
   h2 { color: var(--teal); font-size: 1.5rem; margin-bottom: 18px; }
   .shots { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
@@ -50,8 +51,8 @@
     <p class="pitch">Tocos is the contraction timer that works like a midwife thinks: <strong>one 10-minute check that tells you how often, how long, and how strong.</strong></p>
     <div class="badges">
       <!-- Replace href with real store links at launch -->
-      <a class="badge" href="#"><small>Download on the</small>App Store</a>
-      <a class="badge" href="#"><small>Get it on</small>Google Play</a>
+      <a class="badge" href="https://apps.apple.com/us/app/tocos-contraction-timer/id6799884866" rel="noopener"><small>Download on the</small>App Store</a>
+      <span class="badge badge-soon" aria-disabled="true"><small>Coming soon to</small>Google Play</span>
     </div>
   </header>
 
@@ -93,7 +94,7 @@
   </section>
 
   <section>
-    <p class="price">One simple purchase: <strong>US$2.99</strong><br>No subscription — because you'll only need it for a few weeks, and that should not cost a monthly fee.</p>
+    <p class="price">One-time purchase: <strong>US$2.99</strong><br>No subscription — because you'll only need it for a few weeks, and that should not cost a monthly fee.</p>
   </section>
 
   <section class="articles">
@@ -105,7 +106,12 @@
 
   <section id="privacy">
     <h2>Privacy policy</h2>
-    <p>Tocos does not collect, store or transmit any personal data. All session data stays on your device and, if you use the watch app, syncs directly between your own devices. The app contains no analytics, advertising or tracking of any kind. Contact: <a href="mailto:jasonjedward@gmail.com" style="color:var(--teal)">jasonjedward@gmail.com</a></p>
+    <p><small>Updated 24 November 2026</small></p>
+    <p>Tocos does not collect any personal data, and nothing you record in the app is ever sent to us. There are no accounts, analytics, advertising or tracking of any kind.</p>
+    <p>Your contraction sessions are stored only on your own devices. The phone app keeps your most recent 20 sessions and the watch app your most recent 3. Deleting the app deletes the sessions it has stored.</p>
+    <p><strong>Watch sync.</strong> If you use the watch app, sessions sync between your own phone and watch using the system built into each platform: Apple's WatchConnectivity on iPhone and Apple Watch, and Google's Wear OS Data Layer (part of Google Play services) on Android and Wear OS. When your phone and watch are not directly connected, the Wear OS Data Layer may route the sync through Google's services. This data travels only between your own devices, under Apple's or Google's own privacy terms; it is never sent to us.</p>
+    <p><strong>Backups.</strong> On Android and Wear OS, Tocos opts out of Android cloud backup and device-to-device transfer. On iPhone, your sessions may be included in your own iCloud or computer backups if you have turned those on.</p>
+    <p>Contact: <a href="mailto:jasonjedward@gmail.com" style="color:var(--teal)">jasonjedward@gmail.com</a></p>
   </section>
 
   <section>
