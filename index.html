@@ -36,7 +36,10 @@
   .articles a { display: block; background: var(--panel); border-radius: 12px; padding: 18px 22px; margin-bottom: 12px; color: var(--text); text-decoration: none; }
   .articles a:hover { outline: 1.5px solid var(--teal); }
   .articles span { color: var(--muted); font-size: 0.9rem; display: block; margin-top: 4px; }
-  .disclaimer, #privacy p { color: var(--muted); font-size: 0.95rem; }
+  .disclaimer, #privacy p, #privacy li { color: var(--muted); font-size: 0.95rem; }
+  #privacy h3 { margin: 24px 0 8px; }
+  #privacy p, #privacy ul { margin-bottom: 12px; }
+  #privacy ul { padding-left: 24px; }
   footer { padding: 40px 0 60px; border-top: 1px solid #11302e; text-align: center; color: var(--muted); font-size: 0.9rem; }
   footer a { color: var(--teal); text-decoration: none; }
 </style>
@@ -106,12 +109,74 @@
 
   <section id="privacy">
     <h2>Privacy policy</h2>
-    <p><small>Updated 24 November 2026</small></p>
-    <p>Tocos does not collect any personal data, and nothing you record in the app is ever sent to us. There are no accounts, analytics, advertising or tracking of any kind.</p>
-    <p>Your contraction sessions are stored only on your own devices. The phone app keeps your most recent 20 sessions and the watch app your most recent 3. Deleting the app deletes the sessions it has stored.</p>
-    <p><strong>Watch sync.</strong> If you use the watch app, sessions sync between your own phone and watch using the system built into each platform: Apple's WatchConnectivity on iPhone and Apple Watch, and Google's Wear OS Data Layer (part of Google Play services) on Android and Wear OS. When your phone and watch are not directly connected, the Wear OS Data Layer may route the sync through Google's services. This data travels only between your own devices, under Apple's or Google's own privacy terms; it is never sent to us.</p>
-    <p><strong>Backups.</strong> On Android and Wear OS, Tocos opts out of Android cloud backup and device-to-device transfer. On iPhone, your sessions may be included in your own iCloud or computer backups if you have turned those on.</p>
-    <p>Contact: <a href="mailto:jasonjedward@gmail.com" style="color:var(--teal)">jasonjedward@gmail.com</a></p>
+    <p><small>Last updated: [DATE OF PUBLICATION]</small></p>
+    <p>This policy explains how the Tocos contraction timer apps handle your information. It covers Tocos for iPhone, Apple Watch, Android phones and Wear OS watches (the "app"), and the Tocos website at https://jasonedward.github.io/tocos-app/. "We", "us" and "our" means Flourissh Software Group Pty Ltd, the developer of Tocos.</p>
+    <p>When we handle personal information, we do so in accordance with the Privacy Act 1988 (Cth) and the Australian Privacy Principles, and with other privacy laws that apply where Tocos is offered, including the EU General Data Protection Regulation (GDPR) where it applies.</p>
+    <h3>The short version</h3>
+    <p>We never receive anything you record in Tocos, unless you choose to include it in an email to us. There are no accounts, ads, analytics or tracking, and no Tocos server. Your contraction sessions are saved on your own phone and watch. If you use the watch app, Tocos syncs them between your paired phone and watch using the system tools built into each platform. On Android and Wear OS, that sync can pass through Google's servers end-to-end encrypted, which means neither we nor Google's servers can read it.</p>
+    <p>You can use Tocos without giving us your name or any other identifying details.</p>
+    <h3>1. What the app stores, and where</h3>
+    <p>For each session, Tocos saves:</p>
+    <ul>
+      <li>the start and end time of each contraction you tap</li>
+      <li>the session's start time</li>
+      <li>the strength rating you choose (Mild, Moderate or Strong)</li>
+      <li>whether the session finished</li>
+      <li>random record IDs the app uses to keep sessions in order</li>
+    </ul>
+    <p>Counts, average lengths and frequency are worked out from these timings when you view them. Tocos also saves your settings, such as session length and colour.</p>
+    <p>This information is kept in the app's private storage on your device. The phone app keeps your most recent 20 sessions and the watch app your most recent 3. Those figures are local history limits on each device. If you use a watch, synced copies and backups are separate, as described in sections 2, 3 and 9.</p>
+    <p>Tocos does not ask for your name, email, location, contacts or any account, and it does not read from or write to Apple Health, Google Health Connect or any other health database. Tocos has no server of its own and does not send anything to us. The Android app does not request permission to use the internet. Watch sync is the one exception to on-device-only storage, and it is handled by Apple's and Google's system services, as described below.</p>
+    <h3>2. Watch sync</h3>
+    <p>If you use Tocos on a watch, it automatically syncs your session history between your paired phone and watch:</p>
+    <ul>
+      <li>iPhone and Apple Watch: sync uses Apple's WatchConnectivity framework, which Apple's operating system handles between your paired devices.</li>
+      <li>Android phone and Wear OS watch: sync uses Google's Wearable Data Layer, part of Google Play services. Google says it sends this data directly over Bluetooth when it can. Otherwise it routes the data through Google Cloud, where all data is end-to-end encrypted. Google also says only the same app, with the same package name and signing key, on your paired devices can read it. Google Play services keeps a copy of the most recently synced history on your paired devices so it can deliver it.</li>
+    </ul>
+    <p>Sync data is exchanged only between the Tocos apps on your own devices. It is never sent to us, and we have no way to access it. Apple and Google run these system services under their own privacy terms.</p>
+    <h3>3. Backups</h3>
+    <ul>
+      <li>Android and Wear OS: Tocos opts out of Android cloud backup and device-to-device transfer, so Android does not copy Tocos's stored sessions into those backups.</li>
+      <li>iPhone and Apple Watch: Tocos has no iCloud or CloudKit integration of its own. Session history is stored in a file that is excluded from iCloud and computer backups. App settings, such as session length and colour, may still be included in a backup you make. Backups made before this version may still contain session history until those backups are replaced or deleted. We cannot access your backups.</li>
+    </ul>
+    <h3>4. Purchases</h3>
+    <p>Tocos is a one-time paid app. Payment is handled entirely by the Apple App Store or Google Play under their terms, and we never receive your card details. Apple and Google give developers sales and transaction reports. Apple's Summary Sales Report is aggregated and includes units, country or region, customer price, currency, dates and product identifiers. Google Play's monthly earnings report includes a transaction identifier, transaction date and time, product and package identifiers, buyer country (and, where provided, state and postcode), device model, and amounts. We use these reports only for accounting, tax, refunds and support, and we keep them for as long as tax law requires.</p>
+    <h3>5. If you contact us</h3>
+    <p>If you email us, we receive your email address and whatever you include in your message. We use it only to reply to you, and we keep it for 12 months after your enquiry is resolved. After that it is deleted. Please do not send health details you do not want to share.</p>
+    <h3>6. Sharing and overseas disclosure</h3>
+    <p>We do not sell or rent your information, and we share it only as described in this policy. The only information we ever hold is the email and store records described in sections 4 and 5. We may disclose that information if the law requires us to, or to a professional adviser (for example an accountant) so we can meet tax and legal obligations.</p>
+    <p>Apple, Google or our email provider may process those records outside Australia. It is not practicable to list every country they may use.</p>
+    <p>On Android and Wear OS, watch sync may also route your encrypted session data through Google's servers, which may be outside Australia and outside your country. Google's intermediaries cannot read that data, and neither can we. We do not receive a readable copy, and we cannot access it.</p>
+    <h3>7. Sensitive information</h3>
+    <p>Contraction timings relate to pregnancy and can be health information. That is why Tocos keeps them under your control on your devices, and why we never receive them. If you include health details in an email to us, we use that message only to reply, as described in section 5.</p>
+    <h3>8. Storage and security</h3>
+    <p>Session data is stored in the app's private storage on your device. On Android and Wear OS, Tocos opts out of cloud backup and device-to-device transfer. On iPhone and Apple Watch, session history is excluded from iCloud and computer backups, as described in section 3. Watch sync on Android and Wear OS uses Bluetooth encryption or, if routed through Google Cloud, end-to-end encryption, as described by Google. We do not hold session data on any server of ours.</p>
+    <p>For emails and store reports we do hold, access is limited to people who need them for the purposes in this policy, and we keep them only as long as section 4 or 5 requires.</p>
+    <h3>9. Your choices, access, correction and deletion</h3>
+    <p>You can use Tocos without creating an account or identifying yourself. Because there is no account, Google Play's account-deletion requirement does not apply.</p>
+    <p>Tocos does not have a "delete history" button. Older sessions are removed automatically once the 20-session (phone) or 3-session (watch) limit is reached. To remove your history:</p>
+    <ul>
+      <li>To remove local history, uninstall Tocos from both your phone and your watch. On iPhone, use Delete App. Offloading the app keeps its data.</li>
+      <li>On Android and Wear OS, Google says uninstalling the phone app resets its Data Layer items. Clearing app storage alone may leave sync data that can restore history, so uninstall from your Android phone and every Wear OS watch you used with it.</li>
+      <li>Session history in the current iOS version is excluded from new backups. Copies may remain in backups made before that version until those backups are replaced or deleted. You can delete backups in your iCloud or computer settings.</li>
+      <li>We cannot access the encrypted sync copy held by Google Play services, and we cannot confirm exactly when Google removes any remaining copy.</li>
+    </ul>
+    <p>We do not hold your session data, so there is nothing for us to access, correct or delete on our side, apart from any emails or store records described above.</p>
+    <p>If we hold personal information about you (for example an email you sent us, or a store report that identifies a purchase), you may ask us to give you access to it, to correct it if it is inaccurate, out of date, incomplete, irrelevant or misleading, or to delete it. There is no charge for making a request. Email us using the details in section 14. We will respond within a reasonable time. If we refuse a request, we will tell you why, and how you can complain.</p>
+    <h3>10. Complaints</h3>
+    <p>If you think we have mishandled your personal information, or breached the Australian Privacy Principles, please contact us using the details in section 14 and tell us what happened. We will investigate and write back to you with the outcome and any steps we will take.</p>
+    <p>If you are not satisfied with our response, you can complain to the Office of the Australian Information Commissioner (<a href="https://www.oaic.gov.au" style="color:var(--teal)">https://www.oaic.gov.au</a>). If you are in the European Economic Area, the United Kingdom or Switzerland, you may also complain to your local data protection authority.</p>
+    <h3>11. Children</h3>
+    <p>Tocos is designed for adults and is not directed at children under 13, or the minimum age in your country. We do not knowingly collect personal information from children.</p>
+    <h3>12. This website</h3>
+    <p>This website is hosted on GitHub Pages. We do not add cookies, analytics or tracking to it. GitHub logs and stores visitors' IP addresses for security purposes, under the GitHub Privacy Statement.</p>
+    <h3>13. Links and changes</h3>
+    <p>This website links to other sites, such as the App Store. The Android phone app links to this policy, and the Wear OS app displays its web address. The iPhone and Apple Watch apps include a Privacy policy link in Settings from the next iOS update. Other sites have their own privacy policies.</p>
+    <p>If we change how Tocos handles information, we will update this page and the "Last updated" date before the change takes effect. We cannot reliably notify every user individually, because most people never give us contact details.</p>
+    <h3>14. Contact</h3>
+    <p>Flourissh Software Group Pty Ltd<br>Email: <a href="mailto:accounts@simplesalon.com" style="color:var(--teal)">accounts@simplesalon.com</a></p>
+    <p>If you are in the European Economic Area, the United Kingdom or Switzerland: we handle any personal information you send us (such as a support email) so we can reply to you, and we keep store reports so we can meet tax and accounting obligations. You may ask us for access, correction or deletion, or to restrict our use of that information, using the contact details above.</p>
+    <p>Tocos does not use automated decision-making that could significantly affect your rights or interests.</p>
   </section>
 
   <section>
